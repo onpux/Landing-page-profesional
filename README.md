@@ -27,6 +27,18 @@ Every element exists to solve a concrete problem. Nothing was added to "show off
 6. **Review [Engineering Decisions](docs/engineering-contract.md#el-mecanismo-de-decisión)** — understand why each choice was made.
 7. **Open the repository** — review commit history and architecture.
 
+## Security verification
+
+All links opened in a new tab use `rel="noopener noreferrer"`. This static
+site loads no third-party scripts or styles. Verify the markup with:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The test checks link attributes only; it does not perform browser or
+accessibility testing.
+
 ---
 
 ## Project Constraints
